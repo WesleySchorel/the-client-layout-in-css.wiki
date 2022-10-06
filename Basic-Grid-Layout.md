@@ -8,15 +8,15 @@ In onderstaande afbeelding staan 18 verschillende layouts die met CSS gemaakt ku
 
 **Ik heb de 9 basic layouts op de volgende manier uitgewerkt:**
 
-1. 2 columns en 3 rows_
-1. 1 columns en 4 rows_
-1. 2 columns en 3 rows_
-1. 2 columns en 2 rows_
-1. 2 columns en 3 rows_
-1. 3 columns en 2 rows_
-1. 2 columns en 3 rows_
-1. 3 columns en 2 rows_
-1. 2 columns en 3 rows_
+1. 2 columns en 3 rows
+1. 1 columns en 4 rows
+1. 2 columns en 3 rows
+1. 2 columns en 2 rows
+1. 2 columns en 3 rows
+1. 3 columns en 2 rows
+1. 2 columns en 3 rows
+1. 3 columns en 2 rows
+1. 2 columns en 3 rows
 
 Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen.
 
@@ -30,14 +30,27 @@ Hier onder staan de 9 basic layout schetsenschetsen:
 ## Bouwen
 **Ik heb gebruikt gemaakt van grid met de volgende CSS properties:**
 
-1. Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd_
-1. Met grid-template-area zijn de html document elementen op het grid toegepast_
-1. Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)_
-1. Met grid-template-rows zijn de waardes van de rows aangepast (breedte)_
+1. Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd
+1. Met grid-template-area zijn de html document elementen op het grid toegepast
+1. Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)
+1. Met grid-template-rows zijn de waardes van de rows aangepast (breedte)
 
 Tijdens de bouwfase heb ik de layout in het <style></style> element in de head van het betreffende html document  geïmplementeerd.
 
-
+**Hieronder heb ik een voorbeeld van de basic layout 1 neergezet:**
+>   body {
+>       margin: 0 auto;
+>       max-width: 20em;
+>       gap: 5px;
+>       display: grid;
+>       grid-template-columns: 1fr 2.5fr;
+>       grid-template-rows: 1fr 5fr 0.7fr;
+>       grid-template-areas:
+>         'header header'
+>         'nav main'
+>         'footer footer';
+>     }
+>       }
 
 ## Integreren
 
