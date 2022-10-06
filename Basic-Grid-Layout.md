@@ -21,6 +21,8 @@ Grid 8: 3 columns en 2 rows
 
 Grid 9: 2 columns en 3 rows
 
+Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen.
+
 ## Ontwerpen
 
 ## Bouwen
