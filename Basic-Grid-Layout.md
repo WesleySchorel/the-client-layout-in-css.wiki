@@ -6,17 +6,17 @@ In onderstaande afbeelding staan 18 verschillende layouts die met CSS gemaakt ku
 ![image](https://user-images.githubusercontent.com/112857487/194274558-afd00c70-009e-4689-9fef-9a26e8bf0a75.png)
 
 
-Ik heb de 9 layouts op de volgende manier uitgewerkt:
+**Ik heb de 9 basic layouts op de volgende manier uitgewerkt:**
 
-1. 2 columns en 3 rows
-1. 1 columns en 4 rows
-1. 2 columns en 3 rows
-1. 2 columns en 2 rows
-1. 2 columns en 3 rows
-1. 3 columns en 2 rows
-1. 2 columns en 3 rows
-1. 3 columns en 2 rows
-1. 2 columns en 3 rows
+_1. 2 columns en 3 rows_
+_1. 1 columns en 4 rows_
+_1. 2 columns en 3 rows_
+_1. 2 columns en 2 rows_
+_1. 2 columns en 3 rows_
+_1. 3 columns en 2 rows_
+_1. 2 columns en 3 rows_
+_1. 3 columns en 2 rows_
+_1. 2 columns en 3 rows_
 
 Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen.
 
@@ -28,12 +28,16 @@ Hier onder staan de 9 basic layout schetsenschetsen:
 ((foto's nog toevoegen))
 
 ## Bouwen
-Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
+**Ik heb gebruikt gemaakt van grid met de volgende CSS properties:**
 
-1. Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd
-1. Met grid-template-area zijn de html document elementen op het grid toegepast
-1. Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)
-1. Met grid-template-rows zijn de waardes van de rows aangepast (breedte)
+_1. Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd_
+_1. Met grid-template-area zijn de html document elementen op het grid toegepast_
+_1. Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)_
+_1. Met grid-template-rows zijn de waardes van de rows aangepast (breedte)_
+
+Tijdens de bouwfase heb ik de layout in het <style></style> element in de head van het betreffende html document  geïmplementeerd.
+
+
 
 ## Integreren
 
