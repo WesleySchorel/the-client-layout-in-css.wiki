@@ -1,6 +1,9 @@
 ## Analyseren
 Tijdens het analyseren heb ik de opdracht doorgenomen. De opdracht die we gekregen hadden was om Grid te leren voor layouts en de 9 basic layouts te maken in html. Voordat ik aan de slag ging met de opdracht heb ik A Complete Guide to Grid (https://css-tricks.com/snippets/css/complete-guide-grid/) door genomen. Nadat ik deze guide aandachtig had bestudeerd kon ik beginnen met ontwerpen in de ontwerpfase.
 
+![image](https://user-images.githubusercontent.com/112857487/194274558-afd00c70-009e-4689-9fef-9a26e8bf0a75.png)
+
+
 Ik heb de 9 layouts op de volgende manier uitgewerkt:
 
 1. 2 columns en 3 rows
@@ -19,6 +22,7 @@ Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task
 In de ontwerpfase ben ik begonnen met het schetsen van de grids. Ik heb in de ontwerpfase 9 schetsen gemaakt van de basic layout uit de opdracht.
 De schetsen gaven een goed inzicht om te zien hoeveel columns en rows ik nodig had om de juiste layout te kunnen maken.
 Hier onder staan de 9 basic layout schetsenschetsen:
+
 ((foto's nog toevoegen))
 
 ## Bouwen
