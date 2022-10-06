@@ -1,5 +1,7 @@
 ## Analyseren
-Tijdens het analyseren heb ik de opdracht doorgenomen. De opdracht die we gekregen hadden was om Grid te leren voor layouts en de 9 basic layouts te maken in html. Voordat ik aan de slag ging met de opdracht heb ik A Complete Guide to Grid (https://css-tricks.com/snippets/css/complete-guide-grid/) door genomen. Nadat ik deze guide aandachtig had bestudeerd kon ik beginnen met ontwerpen in de ontwerpfase.
+Tijdens het analyseren heb ik de opdracht doorgenomen. 
+
+In onderstaande afbeelding staan 18 verschillende layouts die met CSS gemaakt kunnen worden. De opdracht die we hierbij gekregen hadden was om Grid te leren hoe Grid layouts werken en de 9 basic layouts en 9 advanced layouts te maken in CSS. Voordat ik aan de slag ging met de opdracht heb ik > A Complete Guide to Grid (https://css-tricks.com/snippets/css/complete-guide-grid/) door genomen. Nadat ik deze guide aandachtig had bestudeerd kon ik beginnen met ontwerpen in de ontwerpfase.
 
 ![image](https://user-images.githubusercontent.com/112857487/194274558-afd00c70-009e-4689-9fef-9a26e8bf0a75.png)
 
