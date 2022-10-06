@@ -45,5 +45,9 @@ Tijdens de bouwfase heb ik de layout in het <style></style> element in de head v
 
 
 ## Integreren
+Tijdens het integreren heb ik mijn werk via een commit push naar Github gedaan zodat mijn werk online terug te vinden is. Daarna heb ik mijn respository online gezet via Github Pages zodat mijn werk ook via een link te bezoeken is. Bij de eerste paar layouts moest ik nog een beetje uitvogelen hoe het werkte maar na de eerste paar kreeg ik het goed onder de knie. De advanced layouts zijn nog wel lastig. Ik ben tot advanced 2 gekomen.
+
+Link naar al mijn Grid Layouts: https://wesleyschorel.github.io/the-client-layout-in-css/src/
 
 ## Testen
+Ik ben tijdens de testfase naar mijn repository gegaan en heb via de link gekeken of alle grids werkte. De layouts die ik gemaakt had werkte zoals het zou moeten. Ik heb bij sommige klasgenoten gekeken hoe zij hun layouts gemaakt hadden en zag dat het aantal columns en rows verschillend kan zijn maar toch hetzelfde resultaat kan opleveren.
