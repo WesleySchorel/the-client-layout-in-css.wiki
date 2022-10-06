@@ -38,19 +38,11 @@ Hier onder staan de 9 basic layout schetsenschetsen:
 Tijdens de bouwfase heb ik de layout in het <style></style> element in de head van het betreffende html document  geïmplementeerd.
 
 **Hieronder heb ik een voorbeeld van de basic layout 1 neergezet:**
->   body {
->       margin: 0 auto;
->       max-width: 20em;
->       gap: 5px;
->       display: grid;
->       grid-template-columns: 1fr 2.5fr;
->       grid-template-rows: 1fr 5fr 0.7fr;
->       grid-template-areas:
->         'header header'
->         'nav main'
->         'footer footer';
->     }
->       }
+![image](https://user-images.githubusercontent.com/112857487/194277436-0867f700-0004-4635-b217-04894957a3d5.png)
+
+**De namen van de html documenten op het grid zijn in deze opdracht niet veranderd en is overal hetzelfde**
+![image](https://user-images.githubusercontent.com/112857487/194277583-78e4ca1b-4041-416f-9a9b-a30df52e1d8f.png)
+
 
 ## Integreren
 
