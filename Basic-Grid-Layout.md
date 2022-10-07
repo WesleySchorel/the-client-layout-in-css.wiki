@@ -25,7 +25,8 @@ In de ontwerpfase ben ik begonnen met het schetsen van de grids. Ik heb in de on
 De schetsen gaven een goed inzicht om te zien hoeveel columns en rows ik nodig had om de juiste layout te kunnen maken.
 Hier onder staan de 9 basic layout schetsenschetsen:
 
-((foto's nog toevoegen))
+![image](https://user-images.githubusercontent.com/112857487/194522290-67f1678d-50ba-4b82-acc9-52ff8afa050a.png)![image](https://user-images.githubusercontent.com/112857487/194522317-4b213382-9f64-4b19-a33a-66aab57a583f.png)
+
 
 ## Bouwen
 **Ik heb gebruikt gemaakt van grid met de volgende CSS properties:**
