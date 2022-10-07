@@ -47,38 +47,47 @@ Tijdens de bouwfase heb ik de layout in het <style></style> element in de head v
 ## Basic 1
 `      grid-template-columns: 1fr 2.5fr;
       grid-template-rows: 1fr 5fr 1fr;`
+
 Door 2 kolommen te hebben en 3 rijen kan je met de 5fr het design wat breder maken.
 ## Basic 2
 `      grid-template-columns: 1fr;
       grid-template-rows: 1fr 1fr 5fr 1fr;`
+
 Door 1 kolom te hebben en 4 rijen kan je met de 5fr het design wat breder maken.
 ## Basic 3
 `      grid-template-columns: 1fr 1fr;
       grid-template-rows: 2.5fr 0.6fr 1fr;`
+
 Door 2 kolommen te hebben en 3 rijen kan je met de 0.6fr het design wat smaller en met de 2.5fr wat hoger maken.
 ## Basic 4
 `      grid-template-columns: 10fr 1fr;
       grid-template-rows: 10fr 10fr;`
+
 Door de fr waardes gelijk te maken ontstaan er gelijke hoogtes.
 ## Basic 5
 `      grid-template-columns: 1fr 1fr;
       grid-template-rows: 1fr 5fr 1fr;`
+
 Door 2 kolommen te hebben en 3 rijen kan je met de 5fr het design wat hoger maken.
 ## Basic 6
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.3fr 1fr;`
+
 Door 3 kolommen te hebben en 2 rijen kan je met de 0.3fr in het column het design wat smaller maken.
 ## Basic 7
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.2fr 1fr 0.2fr;`
+
 Door 3 kolommen te hebben en 3 rijen kan je met de 0.5fr het design gelijk maken.
 ## Basic 8
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.5fr 1fr 1fr;`
+
 Door 3 kolommen te hebben en 3 rijen kan je met de 0.5fr het design gelijk maken.
 ## Basic 9
 `      grid-template-columns: 0.7fr 1fr 1fr;
       grid-template-rows: 0.7fr 2fr 0.3fr;`
+
 Door 3 kolommen te hebben en 3 rijen kan je met de 2fr het design wat hoger maken.
 
 ## Integreren
