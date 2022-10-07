@@ -44,6 +44,33 @@ Tijdens de bouwfase heb ik de layout in het <style></style> element in de head v
 **De namen van de html documenten op het grid zijn in deze opdracht niet veranderd en is overal hetzelfde**
 ![image](https://user-images.githubusercontent.com/112857487/194277583-78e4ca1b-4041-416f-9a9b-a30df52e1d8f.png)
 
+## Basic 1
+`      grid-template-columns: 1fr 2.5fr;
+      grid-template-rows: 1fr 5fr 1fr;`
+## Basic 2
+`      grid-template-columns: 1fr;
+      grid-template-rows: 1fr 1fr 5fr 1fr;`
+## Basic 3
+`      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 2.5fr 0.6fr 1fr;`
+## Basic 4
+`      grid-template-columns: 10fr 1fr;
+      grid-template-rows: 10fr 10fr;`
+## Basic 5
+`      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 5fr 1fr;`
+## Basic 6
+`      grid-template-columns: 0.5fr 1fr 0.5fr;
+      grid-template-rows: 0.3fr 1fr;`
+## Basic 7
+`      grid-template-columns: 0.5fr 1fr 0.5fr;
+      grid-template-rows: 0.2fr 1fr 0.2fr;`
+## Basic 8
+`      grid-template-columns: 0.5fr 1fr 0.5fr;
+      grid-template-rows: 0.5fr 1fr 1fr;`
+## Basic 9
+`      grid-template-columns: 0.7fr 1fr 1fr;
+      grid-template-rows: 0.7fr 2fr 0.3fr;`
 
 ## Integreren
 Tijdens het integreren heb ik mijn werk via een commit push naar Github gedaan zodat mijn werk online terug te vinden is. Daarna heb ik mijn respository online gezet via Github Pages zodat mijn werk ook via een link te bezoeken is. Bij de eerste paar layouts moest ik nog een beetje uitvogelen hoe het werkte maar na de eerste paar kreeg ik het goed onder de knie. De advanced layouts zijn nog wel lastig. Ik ben tot advanced 2 gekomen.
