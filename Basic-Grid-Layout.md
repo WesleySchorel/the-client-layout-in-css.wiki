@@ -67,15 +67,19 @@ Door 2 kolommen te hebben en 3 rijen kan je met de 5fr het design wat hoger make
 ## Basic 6
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.3fr 1fr;`
+Door 3 kolommen te hebben en 2 rijen kan je met de 0.3fr in het column het design wat smaller maken.
 ## Basic 7
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.2fr 1fr 0.2fr;`
+Door 3 kolommen te hebben en 3 rijen kan je met de 0.5fr het design gelijk maken.
 ## Basic 8
 `      grid-template-columns: 0.5fr 1fr 0.5fr;
       grid-template-rows: 0.5fr 1fr 1fr;`
+Door 3 kolommen te hebben en 3 rijen kan je met de 0.5fr het design gelijk maken.
 ## Basic 9
 `      grid-template-columns: 0.7fr 1fr 1fr;
       grid-template-rows: 0.7fr 2fr 0.3fr;`
+Door 3 kolommen te hebben en 3 rijen kan je met de 2fr het design wat hoger maken.
 
 ## Integreren
 Tijdens het integreren heb ik mijn werk via een commit push naar Github gedaan zodat mijn werk online terug te vinden is. Daarna heb ik mijn respository online gezet via Github Pages zodat mijn werk ook via een link te bezoeken is. Bij de eerste paar layouts moest ik nog een beetje uitvogelen hoe het werkte maar na de eerste paar kreeg ik het goed onder de knie. De advanced layouts zijn nog wel lastig. Ik ben tot advanced 2 gekomen.
